@@ -1,0 +1,10 @@
+artifact_location: file:///D:/0depi/HW/Case_Study/mlruns/607932995728415782/models/m-4729a2bb12e14d2f9b718de4f43c3538/artifacts
+creation_timestamp: 1763047213025
+experiment_id: '607932995728415782'
+last_updated_timestamp: 1763047229646
+model_id: m-4729a2bb12e14d2f9b718de4f43c3538
+model_type: null
+name: model
+source_run_id: a7ce471169f244158f08771bfd66cfb3
+status: 2
+status_message: null

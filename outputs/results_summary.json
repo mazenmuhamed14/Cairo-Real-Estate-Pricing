@@ -1,0 +1,17 @@
+{
+    "Linear Regression": {
+        "MAE": 137791.48,
+        "RMSE": 190649.51,
+        "R2": 0.973
+    },
+    "Random Forest": {
+        "MAE": 51173.75,
+        "RMSE": 99380.37,
+        "R2": 0.993
+    },
+    "Gradient Boosting": {
+        "MAE": 53924.09,
+        "RMSE": 72477.82,
+        "R2": 0.996
+    }
+}

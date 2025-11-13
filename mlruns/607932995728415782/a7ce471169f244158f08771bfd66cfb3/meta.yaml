@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/0depi/HW/Case_Study/mlruns/607932995728415782/a7ce471169f244158f08771bfd66cfb3/artifacts
+end_time: 1763047229663
+entry_point_name: ''
+experiment_id: '607932995728415782'
+lifecycle_stage: active
+run_id: a7ce471169f244158f08771bfd66cfb3
+run_name: Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763047209838
+status: 3
+tags: []
+user_id: ADAM

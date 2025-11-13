@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/0depi/HW/Case_Study/mlruns/607932995728415782/3b3698b4da7c4937a793af8fb9b19a65/artifacts
+end_time: 1763047316467
+entry_point_name: ''
+experiment_id: '607932995728415782'
+lifecycle_stage: active
+run_id: 3b3698b4da7c4937a793af8fb9b19a65
+run_name: Gradient Boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763047268238
+status: 3
+tags: []
+user_id: ADAM

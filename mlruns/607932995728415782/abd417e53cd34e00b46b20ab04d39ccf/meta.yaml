@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/0depi/HW/Case_Study/mlruns/607932995728415782/abd417e53cd34e00b46b20ab04d39ccf/artifacts
+end_time: 1763045951436
+entry_point_name: ''
+experiment_id: '607932995728415782'
+lifecycle_stage: active
+run_id: abd417e53cd34e00b46b20ab04d39ccf
+run_name: Random Forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763045910317
+status: 3
+tags: []
+user_id: ADAM

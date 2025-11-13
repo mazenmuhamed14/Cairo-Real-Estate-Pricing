@@ -1,0 +1,17 @@
+# Core
+pandas
+numpy
+scikit-learn
+joblib
+
+# Visualization (optional for EDA or reports)
+matplotlib
+seaborn
+
+# MLflow for experiment tracking
+mlflow
+
+# XGBoost (optional if you used it in model comparison)
+xgboost
+
+
